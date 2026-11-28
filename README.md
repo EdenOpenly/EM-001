@@ -5,8 +5,12 @@ An evidence map of sexual health after gender-affirming care: where the evidence
 **Finding.** Of 959 PubMed records, 190 primary studies (19,819 participants) reported a sexual outcome in transgender people after hormones or genital surgery. Europe and North America contributed 88.7% of participants; East, Southeast and South Asia 5.4%. Korea contributed 3 studies and 70 participants (0.35%), all case series from one centre, with outcomes collected by interview. 46 of 190 studies (24%) used a named, published sexual-function questionnaire; no Korean study did.
 
 - Public page: https://edenopenly.com/korean-evidence-map/
-- Archived deposit (the report PDF and the data files): Zenodo, version 1.1 https://doi.org/10.5281/zenodo.23648451 (all versions: https://doi.org/10.5281/zenodo.23646559; version 1.0: https://doi.org/10.5281/zenodo.23646560)
-- Presented as an e-poster at the Korean Association for Sexual Health (대한성학회) 2026 autumn conference, 21 November 2026
+- Archived deposit: the Zenodo deposits listed in earlier versions of this README are currently unavailable. The report PDF is on the public page, and the data files are in this repository.
+- Presented as an e-poster at the 대한성학회 (Korean Association for Sexual Health) 2026 autumn conference, 21 November 2026
+
+## Update in progress (v1.2)
+
+The full-text verification and update of this map is registered on OSF before any new search or full-text charting: **doi:10.17605/OSF.IO/YM8K3** (protocol v1.0, 29 November 2026). The protocol and the search strings, published before they are run, are in `update-v1.2/`. Version 1.1 below is unchanged until the update is complete.
 
 ## Reproduce the figures
 
@@ -26,7 +30,7 @@ python scripts/search.py     # reruns the final PubMed search and compares it wi
 |---|---|
 | `data/EM-001-search-log.csv` | Every search: database, date, exact string, records |
 | `data/EM-001-screening-decisions.csv` | All 959 PubMed records: decision, basis, reason, country, author-check sample |
-| `data/EM-001-included-studies.csv` | The 188 included studies: country, region, participants, intervention, outcomes, instrument |
+| `data/EM-001-included-studies.csv` | The 190 included studies: country, region, participants, intervention, outcomes, instrument |
 | `data/EM-001-unresolved-records.csv` | The 13 records that could not be obtained |
 | `data/EM-001-author-check.csv` | The 80-record blinded author check (title and abstract) |
 | `data/EM-001-fulltext-check.csv` | Every full-text decision (30) checked blind by an independent human reviewer, with the author's ruling on each disagreement |
@@ -39,11 +43,11 @@ Screening and data extraction were AI-assisted, with fixed prompts (in `prompts/
 
 Country is where participants were recruited or treated. Participants are those for whom a sexual outcome is analysed or reported, where the study says, otherwise those enrolled; Lawrence 2005 and 2006 report the same 232 patients and are counted once (`counted_in_participant_total`).
 
-The KITE cohort (Lee ES et al. 2026, doi:10.1080/26895269.2026.2626839) was found outside the PubMed search and is reported beside the map rather than counted in it. Counted in, Korea would be 4.3% of participants. See Part 4 of the report in the Zenodo deposit.
+The KITE cohort (Lee ES et al. 2026, doi:10.1080/26895269.2026.2626839) was found outside the PubMed search and is reported beside the map rather than counted in it. Counted in, Korea would be 4.3% of participants. See Part 4 of the report on the public page.
 
 ## Corrections
 
-Every correction and change of figure is listed, dated, in the report's correction record (Zenodo deposit) and in the page's revision history. Report errors to editor@edenopenly.com.
+Every correction and change of figure is listed, dated, in the page's revision history. Report errors to editor@edenopenly.com.
 
 ## Competing interests
 
@@ -51,7 +55,7 @@ The author is a transgender woman and a dermatologist, and the founder and sole 
 
 ## How to cite
 
-Eden. Korean patients deserve Korean evidence: an evidence map of sexual health after gender-affirming care (EM-001), version 1.1. Eden Openly; 2026. doi:10.5281/zenodo.23648451
+Eden. Korean patients deserve Korean evidence: an evidence map of sexual health after gender-affirming care (EM-001), version 1.1. Eden Openly; 2026. https://edenopenly.com/korean-evidence-map/
 
 ## Licence
 
