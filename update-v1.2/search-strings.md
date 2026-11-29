@@ -30,4 +30,34 @@ S10 exactly as in `data/EM-001-search-log.csv`, with the end date set to the run
 KCI, RISS and KoreaMed: the EM-001 terms in `data/EM-001-search-log.csv`, rerun to the run date. 대한성학회지: checked for any issue after Vol 5(1).
 
 ## Change log
-(none yet)
+
+### 29 November 2026 (UTC): Europe PMC string corrected before the recorded run
+The string published above did not execute as intended in Europe PMC's parser. This was found on test counts, before any results were retrieved or screened:
+
+1. Unbracketed `OR` between field terms is not parsed as a union. For example, `MESH:"Transgender Persons" OR MESH:"Gender Dysphoria"` returned 237 records, fewer than the first term alone (264). The first concept block returned 606,502 records, a parser fallback.
+2. Truncation inside quoted phrases (`"sexual function*"`) is not supported in Europe PMC, so those terms matched nothing.
+3. The source filter wrongly included `SRC:CBA`.
+
+**Corrections, with no change to the search's concepts or terms:**
+- every term bracketed;
+- `TITLE:`/`ABSTRACT:`/`KW:` replaced by Europe PMC's `TITLE_ABS:` field;
+- the four truncated phrases written out (`"sexual function"`, `"sexual functions"`, `"sexual functioning"`; `"sexual dysfunction(s)"`; `"sexual experience(s)"`; `"gender identity disorder(s)"`);
+- sources limited to `SRC:MED`, `SRC:PMC` and `SRC:AGR`.
+
+**Benchmark:**
+- The corrected string returns 628 records. It finds 181 of the 190 studies included in EM-001 v1.1 (95%) using title, abstract and non-exploded MeSH alone.
+- Most PubMed-only records came from MeSH explosion in PubMed. For example, `"Sexual Dysfunctions, Psychological"[MeSH]` includes Gender Dysphoria in its tree, and Europe PMC does not explode MeSH.
+- PubMed is searched directly, so Europe PMC's role is the non-MEDLINE literature, which has no MeSH and is reached by the text-word strategy.
+
+**Corrected string as run:**
+
+```
+((MESH:"Transgender Persons") OR (MESH:"Sex Reassignment Procedures") OR (MESH:"Gender Dysphoria") OR (TITLE_ABS:transgender*) OR (TITLE_ABS:transsexual*) OR (TITLE_ABS:"trans women") OR (TITLE_ABS:"trans men") OR (TITLE_ABS:"trans people") OR (TITLE_ABS:"trans individuals") OR (TITLE_ABS:transfeminine) OR (TITLE_ABS:transmasculine) OR (TITLE_ABS:nonbinary) OR (TITLE_ABS:non-binary) OR (TITLE_ABS:"gender dysphoria") OR (TITLE_ABS:"gender incongruence") OR (TITLE_ABS:"gender affirming") OR (TITLE_ABS:"gender-affirming") OR (TITLE_ABS:"gender confirming") OR (TITLE_ABS:"gender confirmation") OR (TITLE_ABS:"sex reassignment") OR (TITLE_ABS:vaginoplasty) OR (TITLE_ABS:phalloplasty) OR (TITLE_ABS:metoidioplasty) OR ((TITLE_ABS:"gender identity disorder") OR (TITLE_ABS:"gender identity disorders")) OR (MESH:"Transsexualism") OR (TITLE_ABS:"sex change") OR (TITLE_ABS:"male-to-female") OR (TITLE_ABS:"female-to-male")) AND ((MESH:"Sexual Dysfunction, Physiological") OR (MESH:"Sexual Dysfunctions, Psychological") OR (MESH:"Orgasm") OR (MESH:"Libido") OR (MESH:"Dyspareunia") OR ((TITLE_ABS:"sexual function") OR (TITLE_ABS:"sexual functions") OR (TITLE_ABS:"sexual functioning")) OR ((TITLE_ABS:"sexual dysfunction") OR (TITLE_ABS:"sexual dysfunctions")) OR (TITLE_ABS:"sexual satisfaction") OR (TITLE_ABS:"sexual wellbeing") OR (TITLE_ABS:"sexual well-being") OR (TITLE_ABS:"sexual pleasure") OR (TITLE_ABS:"sexual desire") OR (TITLE_ABS:orgasm*) OR (TITLE_ABS:libido) OR (TITLE_ABS:dyspareunia) OR (TITLE_ABS:erogenous) OR (TITLE_ABS:FSFI) OR (TITLE_ABS:"sexual intercourse") OR (TITLE_ABS:"sexual activity") OR (TITLE_ABS:"sexual life") OR ((TITLE_ABS:"sexual experience") OR (TITLE_ABS:"sexual experiences")) OR (TITLE_ABS:"sexual sensation") OR (TITLE_ABS:"sexually active") OR (TITLE_ABS:coitus) OR (MESH:"Coitus") OR (TITLE_ABS:"sexual quality of life") OR (TITLE_ABS:"sexual arousal") OR (MESH:"Sexual Arousal") OR (TITLE_ABS:arousal) OR (TITLE_ABS:erectile) OR (TITLE_ABS:erection*) OR (TITLE_ABS:lubrication) OR (TITLE_ABS:"genital sensation") OR (TITLE_ABS:"clitoral sensation") OR (TITLE_ABS:"neoclitoral sensation") OR (TITLE_ABS:"tactile sensation")) AND ((TITLE_ABS:vaginoplasty) OR (TITLE_ABS:vulvoplasty) OR (TITLE_ABS:phalloplasty) OR (TITLE_ABS:metoidioplasty) OR (TITLE_ABS:orchiectomy) OR (MESH:"Sex Reassignment Surgery") OR (TITLE_ABS:"sex reassignment") OR (TITLE_ABS:"gender affirming") OR (TITLE_ABS:"gender-affirming") OR (TITLE_ABS:"gender confirming") OR (TITLE_ABS:"hormone therapy") OR (TITLE_ABS:"hormone treatment") OR (TITLE_ABS:testosterone) OR (TITLE_ABS:estradiol) OR (TITLE_ABS:oestradiol) OR (TITLE_ABS:estrogen)) AND (PUB_YEAR:[2000 TO 2026]) AND ((SRC:MED) OR (SRC:PMC) OR (SRC:AGR)) NOT ((PUB_TYPE:"review") OR (PUB_TYPE:"systematic review") OR (PUB_TYPE:"meta-analysis") OR (PUB_TYPE:"editorial") OR (PUB_TYPE:"comment") OR (PUB_TYPE:"letter") OR (PUB_TYPE:"case reports") OR (TITLE:review) OR (TITLE:"meta-analysis"))
+```
+
+### 29 November 2026 (UTC): runs recorded
+| Source | Date (UTC) | Records | Note |
+|---|---|---|---|
+| PubMed (S10 rerun to 2026/11/28) | 2026-11-28 | 966 | 9 not in the v1.1 set; 2 v1.1 records no longer returned (to check) |
+| Europe PMC (corrected string) | 2026-11-29 | 628 | 86 not in the PubMed set |
+| OpenAlex | 2026-11-29 | 1,345 (1,301 after the review/meta-analysis title filter) | 769 not in the PubMed set; finds 177 of the 190 v1.1 includes. Retrieved with page-based paging, because OpenAlex refused cursor paging without an API key (HTTP 401) |
