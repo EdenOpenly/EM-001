@@ -78,3 +78,27 @@ Run in a web browser on the sites' own search forms. Raw results: `search-result
 2. **KCI English phrases.** Unquoted, `gender dysphoria` and `sex reassignment` match the words separately (18,015 and 5,100 records). They were rerun as quoted phrases (22 and 20).
 3. **No October record-ID lists** for the Korean databases are on file, only counts. New records were therefore identified by publication date (2026), not by set difference. A record indexed late with an earlier date would be missed. Record IDs from this run are saved, so the next rerun can be compared by ID.
 4. **Screening** was AI-assisted (Claude), on titles. The nearest records were: a 2026 fMRI study of sexual arousal in trans men after surgery (WJMH; imaging-only outcome, excluded by the existing rule, and also in KoreaMed); a review of gender-affirming voice surgery; and a study of voice satisfaction in trans women. None reports a sexual outcome after hormones or genital surgery.
+
+### 29 November 2026 (UTC): deduplication and title/abstract screening of new records
+**Deduplication** (protocol §5.1). Records were matched on PMID, DOI and normalised title. The 966 PubMed, 628 Europe PMC and 1,301 OpenAlex records (2,895 in total) form 1,794 unique records.
+- 957 had already been screened in v1.1. Under §5.4 those decisions stand.
+- **837 records are new.** Most were found by OpenAlex only (743); 77 were found by Europe PMC only and 4 by PubMed only.
+
+**The two v1.1 records no longer returned by PubMed** were PMIDs 38842883 and 38842870. Both are bioethics pieces in the Hastings Center Report (2024), and both were excluded in v1.1. PubMed now tags them "Comment", so S10's `comment[pt]` exclusion removes them. This has no effect on the map.
+
+**Screening** (protocol §5.2). AI-assisted (Claude), using `prompts/title-abstract-screening.txt` unchanged.
+- Each record's identifier was passed in the prompt's `pmid` field (`PMID:`, `OA:` or `EPMC:` followed by the ID), so the prompt text did not change.
+- No author affiliations were supplied. Country is therefore recorded only where the title or abstract states it, and is completed at full text.
+- 141 records had no abstract available from PubMed, OpenAlex or Europe PMC. As the prompt requires, these were screened on title.
+
+| Decision | Records | Of which probable conference abstracts |
+|---|---|---|
+| Include | 91 | 55 |
+| Unclear | 55 | 21 |
+| Exclude | 691 | 102 |
+
+All 146 includes and unclears go to full text (§5.3).
+
+**Conference abstracts.** OpenAlex indexes journal congress supplements, notably *J Sex Med* abstracts, and these make up about half of the records going to full text. Protocol §3 excludes conference abstracts without a full report. At full text, each is matched to its full publication where one exists; that publication is usually already in the screened set. If none is found, the abstract is excluded with that reason and listed. The screening prompt does not name conference abstracts, so they are handled at full text rather than by editing the fixed prompt.
+
+**Human check** (§5.2). A seeded random sample (seed 20261129) of 10% of AI exclusions, 69 records, goes to the human reviewer blind. The record-level decisions file is published after the check is complete, so that the reviewer cannot see the AI decisions in advance.
