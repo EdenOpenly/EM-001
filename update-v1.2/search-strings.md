@@ -126,3 +126,20 @@ All 146 includes and unclears go to full text (§5.3).
 **Overlap.** The *J Sex Med* 2026 conference abstract from the same Kangdong team (22 patients, 11 sigmoid and 11 peritoneal, Jan 2021 to May 2023) overlaps this cohort. Under the overlap rule, participants are counted once, through the full paper. The conference abstract is excluded under §3 unless a full report of the peritoneal arm appears.
 
 **Effect on published figures.** Both eligible studies were published before the v1.1 search (25 October 2026), so **v1.1 missed them**. The Korean study count rises from 3 to 4 (pending the §6 checks), and the published Korea share will change. Under protocol §8, the corrected figures are computed at the freeze and listed on the EM-001 page, dated, with the old and new values, before any journal submission.
+
+### 29 November 2026 (UTC): conference abstracts, other sources, full-text assessment (batch 1)
+**Conference abstracts** (76 of the 146 records sent to full text). Each was matched to a later full paper by first author and title overlap, using OpenAlex. The matching was automated and is included in the 20% human check of full-text decisions.
+- 7 are earlier abstracts of studies already included in v1.1. They are counted once, through the full paper.
+- 4 led to full papers that none of the searches had retrieved. These are recorded under PRISMA "other sources: follow-up of conference abstracts" and go to full-text assessment:
+  - 10.1016/j.esxm.2022.100572
+  - 10.1016/j.urology.2025.11.150
+  - 10.21037/tau-2025-714
+  - 10.1007/s44337-026-00612-w
+- 65 had no full report found and are excluded under §3 (conference abstract without a full report). They are listed in the conference-abstract file.
+
+**Full-text assessment, batch 1** (11 records with full text in hand). AI-assisted, using `prompts/full-text-screening.txt`. One logistics change: the full texts were read from local extracted files rather than the archive, because most are not yet archived. The decision rule was unchanged.
+- **Result:** 8 included, 3 excluded.
+- **One AI decision was changed on a second read.** The PDF of Namba et al. 2007 (*Acta Med Okayama*, Japan, PMID 18183081) did not extract with the first tool (an embedded Japanese font), so the first read rested on the abstract and included it. The full text, extracted with a second tool, shows that sexual activity appears only as post-operative permission in the Methods; the Results report no sexual outcome. It is excluded under §3(d), using the §6 results-section rule. This is recorded as an AI second read, for the author's ruling, not as human verification.
+- **Flagged for the author's ruling:** OA:W3106811189, a nonsystematic review whose Table 5 summarises 22 of the authors' own patients without methods. Excluded under criterion (a).
+
+Record-level full-text decisions are published with the screening decisions after the human checks.
