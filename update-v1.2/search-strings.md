@@ -102,3 +102,27 @@ All 146 includes and unclears go to full text (§5.3).
 **Conference abstracts.** OpenAlex indexes journal congress supplements, notably *J Sex Med* abstracts, and these make up about half of the records going to full text. Protocol §3 excludes conference abstracts without a full report. At full text, each is matched to its full publication where one exists; that publication is usually already in the screened set. If none is found, the abstract is excluded with that reason and listed. The screening prompt does not name conference abstracts, so they are handled at full text rather than by editing the fixed prompt.
 
 **Human check** (§5.2). A seeded random sample (seed 20261129) of 10% of AI exclusions, 69 records, goes to the human reviewer blind. The record-level decisions file is published after the check is complete, so that the reviewer cannot see the AI decisions in advance.
+
+### 29 November 2026 (UTC): deviation. The title-word "review" exclusion removed primary studies
+**What was found.** During full-text retrieval, a Korean primary study was found that none of the three searches had returned: Kim KH et al., *Medicine (Baltimore)* 2026, PMID 41760062. It reports sexual activity after robot-assisted sigmoid vaginoplasty in 12 trans women at Kangdong Sacred Heart Hospital.
+- **Cause.** Its title says "a retrospective review of 12 cases". S10's exclusion `review[ti]` removes any record with "review" in the title, whatever the study design. The same rule was carried into Europe PMC (`TITLE:review`) and into the OpenAlex title filter.
+- **Scope.** This affects EM-001 v1.0–v1.1 as well as this update.
+
+**Correction**, made before any further screening:
+- The title-word exclusion `review[ti]` / `TITLE:review` / the "review" title filter is removed from all three sources.
+- Publication-type exclusions (`review[pt]`, `PUB_TYPE:"review"`, and so on) are kept, as are the "meta-analysis" and "systematic review" title terms.
+- Each source was rerun without the term:
+  - PubMed: 974 records (8 more).
+  - Europe PMC: 634 records (6 more).
+  - OpenAlex: the 44 records removed by the title filter were recovered from the saved raw results.
+- After deduplication against everything already screened, 50 records were new.
+
+**Screening of the 50** (AI-assisted, Claude, same criteria): 47 excluded (reviews, case reports, MRKH and other non-trans populations, facial surgery); 3 to full text.
+- **PMID 41760062** (Korea; Kim KH et al. 2026): eligible. Confirmed from the full text: sexual activity in 9 of 12 patients, a yes/no item with no named questionnaire.
+- **PMID 34026813** (Brazil; da Silva et al., *Front Surg* 2021): 214 penile inversion vaginoplasties over 20 years, with regular intercourse reported in 181 (85%). Likely eligible; full-text check pending.
+- **PMID 41133896**: excluded on reading the abstract (systematic review).
+- 36162722 (adolescent sexual and reproductive health conversations) was excluded: no exposure outcome.
+
+**Overlap.** The *J Sex Med* 2026 conference abstract from the same Kangdong team (22 patients, 11 sigmoid and 11 peritoneal, Jan 2021 to May 2023) overlaps this cohort. Under the overlap rule, participants are counted once, through the full paper. The conference abstract is excluded under §3 unless a full report of the peritoneal arm appears.
+
+**Effect on published figures.** Both eligible studies were published before the v1.1 search (25 October 2026), so **v1.1 missed them**. The Korean study count rises from 3 to 4 (pending the §6 checks), and the published Korea share will change. Under protocol §8, the corrected figures are computed at the freeze and listed on the EM-001 page, dated, with the old and new values, before any journal submission.
