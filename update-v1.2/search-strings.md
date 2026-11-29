@@ -61,3 +61,20 @@ The string published above did not execute as intended in Europe PMC's parser. T
 | PubMed (S10 rerun to 2026/11/28) | 2026-11-28 | 966 | 9 not in the v1.1 set; 2 v1.1 records no longer returned (to check) |
 | Europe PMC (corrected string) | 2026-11-29 | 628 | 86 not in the PubMed set |
 | OpenAlex | 2026-11-29 | 1,345 (1,301 after the review/meta-analysis title filter) | 769 not in the PubMed set; finds 177 of the 190 v1.1 includes. Retrieved with page-based paging, because OpenAlex refused cursor paging without an API key (HTTP 401) |
+
+### 29 November 2026 (UTC): Korean databases rerun
+Run in a web browser on the sites' own search forms. Raw results: `search-results/koreamed-2026-11-29.json`, `search-results/kci-2026-11-29.json`, `search-results/riss-2026-11-29.json`.
+
+| Source | Search | Records now (October) | Records new since October | Eligible new records |
+|---|---|---|---|---|
+| KoreaMed | Basic search, same string | 65 (65) | None dated after Sep 2026 | 0 |
+| KCI | 12 recorded terms (see note) | 1,418 unique; 트랜스젠더 190 (190), 성전환 500 (497) | 125 dated 2026, all title-screened; 7 dated Oct 2026 or later | 0 |
+| RISS theses | 트랜스젠더; 성전환 | 174 (171); 12,889 (12,748) | All 20 theses dated 2026 for 트랜스젠더, plus the first 100 by relevance for 성전환 2026, title-screened | 0 |
+| RISS domestic articles | 트랜스젠더; 성전환; 성주체성장애 | 333 (328); 4,851 (4,824); 32 (32) | All 23 articles dated 2026 for 트랜스젠더 and the single 성주체성장애 2026 record, plus the first 100 by relevance for 성전환 2026, title-screened | 0 |
+| 대한성학회지 (ekjsh.org) | Issue archive | Latest issue Vol 5(1), 2021 | No issue since | 0 |
+
+**Notes and deviations:**
+1. **KCI terms.** The October log records 12 of the 33 KCI terms by name. The other 21 are not on file, so only the 12 were rerun. The full list is to be recovered from the October exports and the remaining terms run before the freeze. Until then, the KCI rerun is incomplete.
+2. **KCI English phrases.** Unquoted, `gender dysphoria` and `sex reassignment` match the words separately (18,015 and 5,100 records). They were rerun as quoted phrases (22 and 20).
+3. **No October record-ID lists** for the Korean databases are on file, only counts. New records were therefore identified by publication date (2026), not by set difference. A record indexed late with an earlier date would be missed. Record IDs from this run are saved, so the next rerun can be compared by ID.
+4. **Screening** was AI-assisted (Claude), on titles. The nearest records were: a 2026 fMRI study of sexual arousal in trans men after surgery (WJMH; imaging-only outcome, excluded by the existing rule, and also in KoreaMed); a review of gender-affirming voice surgery; and a study of voice satisfaction in trans women. None reports a sexual outcome after hormones or genital surgery.
