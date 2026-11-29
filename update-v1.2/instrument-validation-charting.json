@@ -1,0 +1,267 @@
+[
+  {
+    "file": "10.1001:jamanetworkopen.2025.4708.txt",
+    "citation": {"first_author": "Kaur MN", "year": 2025, "journal": "JAMA Network Open 8(4):e254708", "title": "Development and Assessment of a Patient-Reported Outcome Instrument for Gender-Affirming Care"},
+    "instrument": {"name": "GENDER-Q", "version": "field-test version 55 scales/959 items, reduced to 54 scales + 2 checklists (547 items in scales); sexual domain = Sexual well-being scale (12 items) and Orgasm scale (8 items)", "n_items": "54 scales, 547 items total; Sexual well-being 12, Orgasm 8"},
+    "language_validated": ["English", "Danish", "Dutch", "French-Canadian"],
+    "sample": {"who": "Transgender and gender-diverse adults seeking or having received gender-affirming care within past 5 years (masculinising 48.6%, feminising 41.3%, other 10.0%)", "n": 5497, "n_sexual_scales": "Sexual well-being 3674/3898 included in RMT; Orgasm 1313/1470", "country": "21 clinical sites in Canada, US, Netherlands, Spain plus community recruitment (Prolific, Trans PULSE Canada, social media); residence US 44.4%, Canada 31.9%, UK 5.7%, Australia 5.0%, Denmark 3.1%, Netherlands 2.5%, other 7.3%", "setting": "Online REDCap cross-sectional field test, Feb 2022-Mar 2024; 92.8% completed in English; 77.1% White, 1.5% East Asian"},
+    "transgender_participants": {"included": true, "reported_separately": "Entire sample is TGD; DIF by treatment goal (masculinising vs feminising) tested.", "quote": "A total of 5497 participants (mean [SD] age, 32.8 [12.3] years; 1837 [33.4%] men; 1307 [23.8%] nonbinary individuals; and 2036 [37.0%] women) completed the field test survey."},
+    "psychometrics": {
+      "internal_consistency": "Sexual well-being PSI 0.92/0.92, alpha 0.94/0.93 (with/without extremes); Orgasm PSI 0.90/0.89, alpha 0.93/0.91. Across scales PSI >0.85 for 45 (with extremes) / 49 (without) scales.",
+      "factor_structure": "Rasch measurement theory (unrestricted partial credit model, RUMM2030): Sexual well-being chi2 72.53 (108), P>.99; Orgasm chi2 78.67 (64), P=.10; DIF by age 1 item / by goal 6 items for Sexual well-being, 0/3 for Orgasm, with r=1.00 between original and split person locations.",
+      "test_retest": "7-14 day TRT, 2-way mixed ICC absolute agreement; all scales ICC(average) >0.70 except phalloplasty donor flap (0.65). Scale-specific ICCs (incl. sexual scales) only in eTable 3, not in this text.",
+      "construct_validity": "Hypothesis-based: scores increase across categorical overall-question responses (example given for psychological well-being 45 vs 85 points); sexual-scale results only in eTable 4, not in text.",
+      "discriminant_validity": "not reported",
+      "cutoff_ROC": "not applicable/not reported",
+      "content_validity": "Step 1 (reported elsewhere): concept elicitation, cognitive debriefing with 7-14 patients and 4-37 clinicians per scale, pilot with 601 participants; translation by PRO Consortium/ISPOR methods."
+    },
+    "paper_claim": "\"In this cross-sectional study of 5497 TGD adults, the instrument demonstrated reliability and validity.\"",
+    "limitations_trans_or_korea": [
+      "No Korean version; no Asian-language version; only 1.5% East Asian participants; authors note predominantly White sample limits generalisability and cross-cultural validity not yet established.",
+      "Sexual-scale TRT and construct-validity figures are in supplementary tables not present in this text.",
+      "Measures sexual well-being/orgasm, not a conventional sexual-function index; online self-selected sample.",
+      "Authors (Kaur, Pusic, Klassen) are codevelopers receiving royalties (COI)."
+    ],
+    "internal_inconsistencies": [
+      "Text says 52 of 55 scales validated with 3 exceptions (binding split into 2, 2 became checklists) yielding 54 scales - arithmetic consistent only via the split.",
+      "Masculinising n 2674 in text vs 2673 in Table 1.",
+      "Text says clinic scale PSI with extremes fell to 0.63, but Table 3 shows 0.74.",
+      "TRT range lowest cited 0.73 'genital masculinization, donor site adverse effects' while abstract says only phalloplasty donor flap <0.70 (0.65)."
+    ],
+    "confidence": "Main text complete including Tables 1-3; Figures 1-2 and Supplement 1 eTables 1-7 (TRT, construct validity per scale) not present."
+  },
+  {
+    "file": "10.1016:j.esxm.2020.05.006.txt",
+    "citation": {"first_author": "Reisner SL", "year": 2020, "journal": "Sexual Medicine 8(3):350-360", "title": "Initial Psychometric Evaluation of a Brief Sexual Functioning Screening Tool for Transmasculine Adults: Transmasculine Sexual Functioning Index"},
+    "instrument": {"name": "Transmasculine Sexual Functioning Index (TM-SFI)", "version": "adaptation of FSFI-6 (Isidori 2010) with community task force; 'vaginal' changed to 'frontal' penetration; 4-week recall", "n_items": 6},
+    "language_validated": ["English (US)"],
+    "sample": {"who": "Transmasculine adults (assigned female at birth; trans men 48.0-50.4%, man/male 28.7%, genderqueer/non-binary 20.0%, another gender 3.3%); ~80% on testosterone; 40% chest surgery", "n": 150, "country": "USA (Boston, MA)", "setting": "Convenience sample from a biobehavioural cervical-cancer-screening study at a federally qualified community health centre specialising in transgender care; computer-assisted self-interview"},
+    "transgender_participants": {"included": true, "reported_separately": "Entire sample transmasculine; no transfeminine participants.", "quote": "The resulting scale, the Transmasculine Sexual Functioning Index (TM-SFI), was administered to 150 TM adults via computer-assisted self-interview."},
+    "psychometrics": {
+      "internal_consistency": "Cronbach alpha 0.80; item correlations 0.21-0.80 (P<.05)",
+      "factor_structure": "EFA: all 6 items loaded on one factor (reported eigenvalue 11.13; loadings >0.50)",
+      "test_retest": "not tested",
+      "construct_validity": "Only the single-factor EFA is described as construct validity; known-groups-type associations: chest surgery aOR 2.75 (1.19-6.34) for higher tertile, body-image self-consciousness aOR 0.42 (0.18-0.94)",
+      "discriminant_validity": "not tested",
+      "cutoff_ROC": "none; tertiles (low 0-19, moderate 20-24, high 25-30) defined from raw scores; no clinical criterion",
+      "content_validity": "Adapted with community task force of TM members and multidisciplinary team incl. TM staff; 'piloted' but no cognitive-interview data reported"
+    },
+    "paper_claim": "\"Initial evaluation of the TM-SFI warrants formal psychometric validation against clinical diagnoses of sexual functioning concerns in TM patients.\"",
+    "limitations_trans_or_korea": [
+      "Transmasculine only; all had a cervix (no genital-surgery recipients); not applicable to trans women.",
+      "English only, US, 74.7% White; no Korean version.",
+      "Initial evaluation only: no test-retest, no criterion validity, no convergent validity against another sexual-function measure.",
+      "Lubrication item retained in FSFI form; authors note measure cannot capture sexual esteem/pleasure."
+    ],
+    "internal_inconsistencies": [
+      "Eigenvalue 11.13 is impossible for a 6-item scale (eigenvalues sum to 6).",
+      "Abstract chest-surgery aOR 2.46 (1.08-5.64, P=.033) vs Results/Table 2 aOR 2.75 (1.19-6.34, P=.018); 2.46 is the unadjusted OR in Table 2 (CI 1.31-4.60).",
+      "Trans man/FtM 50.4% in text vs 72/150 = 48.0% in Table 2.",
+      "Range stated 0-30 although desire and satisfaction items have minimum 1."
+    ],
+    "confidence": "Full text appears complete (PMC extraction, tables flattened but readable)."
+  },
+  {
+    "file": "10.1016:j.urology.2004.12.052.txt",
+    "citation": {"first_author": "Ku JH", "year": 2005, "journal": "Urology 65:1179-1182", "title": "Cross-cultural differences for adapting translated five-item version of International Index of Erectile Function: results of a Korean study"},
+    "instrument": {"name": "IIEF-5 (Rosen RIIEF-5) vs newly derived Korean KIIEF-5 from Korean IIEF-15", "version": "Korean IIEF-15 (Chung 1999); KIIEF-5 = items 15, 5, 13, 4, 2", "n_items": "5 (derived from 15)"},
+    "language_validated": ["Korean"],
+    "sample": {"who": "Cisgender heterosexual men: ED patients (stable female partner >=6 months, ED >=6 months) and controls without ED", "n": 307, "n_detail": "151 ED, 156 controls", "country": "South Korea", "setting": "Seoul National University Hospital urology outpatient department; self-administered"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "All patients were in a stable and heterosexual relationship."},
+    "psychometrics": {
+      "internal_consistency": "not reported",
+      "factor_structure": "not reported (CART item selection by relative importance)",
+      "test_retest": "not reported",
+      "construct_validity": "Known-groups: KIIEF-5 mean 12.4 ED vs 22.2 control; RIIEF-5 12.7 vs 22.6; IIEF-15 39.9 vs 63.4 (all P<0.001)",
+      "discriminant_validity": "known-groups as above",
+      "cutoff_ROC": "Cut-off 21 for both: KIIEF-5 sens 0.97, spec 0.91; RIIEF-5 sens 0.94, spec 0.90; PPV ~0.90; AUC not reported",
+      "content_validity": "not tested (relies on prior Korean IIEF validation)"
+    },
+    "paper_claim": "\"Although the RIIEF-5 may be adapted for a Korean population, the KIIEF-5 can aid in decreasing the incidence of an incorrect diagnosis of ED ... our findings suggest that the equivalence of psychometric properties does not imply cross-cultural equivalence.\"",
+    "limitations_trans_or_korea": [
+      "Cis men with penile erection only; constructs (erection, penetration of female partner) inapplicable to trans women post-vaginoplasty; untested in trans men post-phalloplasty.",
+      "Clinic-based, not community; diagnosis known beforehand (retrospective evaluation, authors' own words); CART derivation and ROC evaluated on same sample (no validation set).",
+      "No reliability statistics."
+    ],
+    "internal_inconsistencies": ["Text says 98% of ED men correctly classified while sensitivity reported 0.97."],
+    "confidence": "Complete article text including Tables I-II; Figure 1 (ROC curves) image not present."
+  },
+  {
+    "file": "10.1097:og9.0000000000000135.txt",
+    "citation": {"first_author": "Pope R", "year": 2025, "journal": "O&G Open 2(6):e1-e9", "title": "Validation of a Sexual Function Survey for Transwomen After Vaginoplasty"},
+    "instrument": {"name": "SatisFunction Survey Post Vaginoplasty", "version": "32-item phase-5 version; final 34-item, 8-domain version (Genital Self-Image, Desire, Arousal, Lubrication, Orgasm, Satisfaction, Pain, Anatomy); scored -2 to +2", "n_items": 34},
+    "language_validated": ["English (North American)"],
+    "sample": {"who": "Transgender and gender-diverse individuals >=3 months post-vaginoplasty (final: 82 trans women, 5 non-binary, 9 other)", "n": "Phase 5: 50 (30 cognitive interviews); Phase 7: 100 completed, 96 analysed", "country": "USA (Cleveland, Ohio)", "setting": "University Hospitals Cleveland Medical Center; recruited at patient visits, compensated; Community Advisory Board of 5 trans women"},
+    "transgender_participants": {"included": true, "reported_separately": "Entire sample trans/gender-diverse post-vaginoplasty.", "quote": "Most (n=82) identified as transwoman, although a few identified as nonbinary (n=5) or other (n=9)."},
+    "psychometrics": {
+      "internal_consistency": "No Cronbach alpha. 'Internal consistency' = domain-total correlations (Anatomy r=0.856, Arousal 0.767, Orgasm 0.748; all P<.001) and interdomain correlations (Arousal-Orgasm r=0.552, Orgasm-Satisfaction 0.378)",
+      "factor_structure": "EFA (principal axis, oblimin; Horn parallel analysis suggested 5 factors): genital sensation, arousal/desire, orgasm/sensation, pain, vaginal canal anatomy (depth/circumference); several items load <0.3 or cross-load",
+      "test_retest": "No ICC; 1-month cognitive-interview re-confirmation of responses, 99.0% concordance (n=30)",
+      "construct_validity": "Cognitive-interview concordance 99.0%; correlation with FSDS(-R): total r=-0.304 (P=.003) / -0.31 (95% CI -0.48 to -0.12)",
+      "discriminant_validity": "Labelled 'divergent validity': FSDS-R negatively correlated with Satisfaction r=-0.416, Desire -0.302, Genital Self-Image -0.216, Anatomy -0.266; no correlation with Lubrication, Orgasm, Pain",
+      "cutoff_ROC": "none",
+      "content_validity": "Phases 1-4 (reported in Sahmoud 2025): literature review, 16-person cognitive interviews, 5-person expert panel, Community Advisory Board; phase 6 CAB review added 2 pain items and bipolar response options"
+    },
+    "paper_claim": "\"This survey has now been developed and validated through a seven-phase process ... and can be reliably used clinically and in research.\"",
+    "limitations_trans_or_korea": [
+      "Single US centre, English only; authors limit to 'North American English speakers'; no Korean version.",
+      "Post-vaginoplasty trans women only; time since surgery not assessed or controlled.",
+      "No alpha, no ICC; FSDS used as comparator was developed in cis women; 'divergent validity' is really convergent (related construct).",
+      "Final 34-item version's structure (5 factors) did not reproduce the 8 designed domains."
+    ],
+    "internal_inconsistencies": [
+      "Abstract: 'Factor analysis supported an eight-factor structure'; Results/Table 2: parallel analysis retained five factors.",
+      "Abstract describes 32-question survey; final validated version is 34 items.",
+      "Instrument named both FSDS and FSDS-Revised.",
+      "Table 2 footnote factor labels differ from text factor descriptions."
+    ],
+    "confidence": "Text complete; Figures 1-3 (correlation heat map with domain-total r values) are images not present; Appendices 1-2 (survey items, scoring) online only. Minus signs rendered as '2' (e.g. 20.416 = -0.416)."
+  },
+  {
+    "file": "10.1111:j.1743-6109.2006.00328.x.txt",
+    "citation": {"first_author": "Bae JH", "year": 2006, "journal": "Journal of Sexual Medicine 3:1013-1017", "title": "Development of a Korean Version of the Female Sexual Distress Scale"},
+    "instrument": {"name": "Female Sexual Distress Scale - Korean (FSDS-K)", "version": "20-item version translated; 16-item version derived by factor analysis (original FSDS 12-item final version not reproduced)", "n_items": "20 (and derived 16)"},
+    "language_validated": ["Korean"],
+    "sample": {"who": "Healthy married cisgender women, age 24-62 (mean 35.1)", "n": 104, "country": "South Korea", "setting": "Recruited by randomised direct mail/telephone survey, self-administered at Korea University Hospital clinic; 14 (13.5%) self-reported sexual distress"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "Data from 104 married healthy women were finally available for analysis."},
+    "psychometrics": {
+      "internal_consistency": "20-item alpha 0.96; 16-item alpha 0.99 in Results (0.97 in Abstract)",
+      "factor_structure": "EFA: 2 factors (eigenvalues 12.28, 1.87); factor 1 = 16 items",
+      "test_retest": "2-week Pearson r=0.99 (20-item and 16-item)",
+      "construct_validity": "not separately tested",
+      "discriminant_validity": "Known-groups vs single self-report distress question: means 28.4 vs 9.3, t=-7.34, P<0.01",
+      "cutoff_ROC": "20-item cut-off 20: sens 71.4%, spec 92.2%, AUC 0.862; 16-item cut-off 16: sens 78.6%, spec 87.8%, AUC 0.883",
+      "content_validity": "Forward translation (urologist + bilingual psychiatrist), blind back-translation, 6-person committee; no cognitive interviews reported"
+    },
+    "paper_claim": "\"The Korean version of the FSDS (20-item) might be a useful tool for screening sexually distressed women in Korea. Instead of the 12-item version of the original FSDS, the 16-item FSDS was validated in this study.\"",
+    "limitations_trans_or_korea": [
+      "Married cis women only; no trans or SGM participants.",
+      "Small sample, only 14 'cases'; reference standard a single self-report item, not clinical diagnosis (authors acknowledge cut-off may be misleading).",
+      "Factor solution yields a different short form than original FSDS-12."
+    ],
+    "internal_inconsistencies": [
+      "Methods say 'original two-item FSDS' and Table 3 heading 'two-item' - evidently 20-item.",
+      "Abstract says principal axis factoring; Results say principal component analysis with oblique rotation.",
+      "16-item alpha 0.97 (Abstract) vs 0.99 (Results/Table 6).",
+      "Tables 3/6 'Total 0.99' appears in alpha column while footnote gives alpha 0.96."
+    ],
+    "confidence": "Complete text with Tables 1-6."
+  },
+  {
+    "file": "10.3346:jkms.2014.29.6.758.txt",
+    "citation": {"first_author": "Lee Y", "year": 2014, "journal": "Journal of Korean Medical Science 29(6):758-763", "title": "Development and Evaluation of Korean Version of Quality of Sexual Function (QSF-K) in Healthy Korean Women"},
+    "instrument": {"name": "Quality of Sexual Function - Korean (QSF-K)", "version": "Heinemann 2005 QSF; 32 scored items in 4 domains (psycho-somatic QOL 13, sexual activity 7, sexual (dys)function self-reflection 7, partner's view 5) plus 8 general questions", "n_items": "40 (32 scored)"},
+    "language_validated": ["Korean"],
+    "sample": {"who": "Cisgender women without cancer, sexually active within 3 months, mean age 48.1; 91.8% married", "n": 220, "n_retest": 199, "country": "South Korea", "setting": "Outpatient Center for Uterine Cancer, National Cancer Center, Goyang; Feb-Jul 2013 (same cohort/IRB NCCNCS-12-685 as the FSFI-6K paper)"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "The participants were 220 women who visited the Center for Uterine Cancer at the National Cancer Center in Korea."},
+    "psychometrics": {
+      "internal_consistency": "Cronbach alpha 0.83 total (domains 0.61-0.90); IIC 0.11-0.76",
+      "factor_structure": "not tested",
+      "test_retest": "ICC 0.70 total (3+/-1 weeks; retest by telephone): QOL 0.69, ACT 0.62, SDFS 0.52, SDFP 0.52",
+      "construct_validity": "AUC vs FSFI-K: total 0.717, sexual activity 0.838 (others 0.54-0.58); vs EORTC QLQ-C30 Global Health/QOL: total 0.728, psycho-somatic QOL 0.758",
+      "discriminant_validity": "Item-discriminant validity 90-100%",
+      "cutoff_ROC": "No new cut-off; QSF norm categories (no/little, mild, moderate, severe) applied - 51.8% mild",
+      "content_validity": "Forward translation by 3 bilingual researchers, 7-expert panel, back-translation, Korean-language scholar, pilot test with target population"
+    },
+    "paper_claim": "\"In conclusion, we successfully developed the QSF-K and the reliability and validity was confirmed in a sample of Korean women.\"",
+    "limitations_trans_or_korea": [
+      "Women only although QSF is designed for both genders; no men, no trans participants.",
+      "Gynaecologic-oncology outpatient setting (non-cancer attendees); mode change face-to-face to telephone at retest.",
+      "Sub-domain AUCs for 3 of 4 domains not acceptable (authors' own assessment); SDFS/SDFP test-retest below 0.70."
+    ],
+    "internal_inconsistencies": [
+      "IIC for QOL given as 0.11-0.76 in Results vs 0.37-0.76 in Discussion.",
+      "Discussion says 12.2%/29.5% Korean vs 17.4%/35.8% German yet frames Korean women as rating lower - direction unclear."
+    ],
+    "confidence": "PMC text extraction; Tables 1-5 contents MISSING (only captions present); Fig. 1 absent. Domain-level alpha values per domain not recoverable."
+  },
+  {
+    "file": "10.3349:ymj.2014.55.5.1442.txt",
+    "citation": {"first_author": "Lee Y", "year": 2014, "journal": "Yonsei Medical Journal 55(5):1442-1446", "title": "Development and Validation of the Korean Version of the Female Sexual Function Index-6 (FSFI-6K)"},
+    "instrument": {"name": "Female Sexual Function Index-6, Korean (FSFI-6K)", "version": "Isidori 2010 FSFI-6; score range 2-30", "n_items": 6},
+    "language_validated": ["Korean"],
+    "sample": {"who": "Cisgender women without cancer, sexually active within 3 months; 'median' (sic) age 48.1+/-7.6; 91.8% married; 47.7% postmenopausal; 40.5% FSD by FSFI-K", "n": 220, "n_retest": 199, "country": "South Korea", "setting": "Outpatient Center for Uterine Cancer (Ob/Gyn), National Cancer Center, Feb-Jul 2013 (same cohort as QSF-K paper)"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "Participants were included in this study if 1) they were not diagnosed with cancer, 2) were above 18 years old, 3) were able to speak and understand Korean, and 4) had sexual activity within 3 months of the inclusion date."},
+    "psychometrics": {
+      "internal_consistency": "Cronbach alpha 0.888",
+      "factor_structure": "not tested",
+      "test_retest": "ICC 0.606 (3+/-1 weeks)",
+      "construct_validity": "Concurrent validity with FSFI-19K: domain Spearman r 0.67-0.81 (all p<0.001)",
+      "discriminant_validity": "ROC vs FSFI-K-defined FSD: AUC 0.948 (0.920-0.976)",
+      "cutoff_ROC": "Cut-off 21: sensitivity 89.9% (0.89 in abstract), specificity 86.3%",
+      "content_validity": "2 translators, blinded bilingual back-translation, review by 2 researchers, pilot with 30 participants (no misunderstanding reported)"
+    },
+    "paper_claim": "\"The FSFI-6K has high internal consistency and acceptable reliability. This validated questionnaire can be used in the Korean population.\"",
+    "limitations_trans_or_korea": [
+      "Cis women only; vaginal-penetration pain item and lubrication item presuppose natal vaginal anatomy; untested in trans people.",
+      "Reference standard is FSFI-K (same-instrument family), not clinical/DSM diagnosis (authors acknowledge).",
+      "Test-retest ICC only 0.606; Ob/Gyn outpatient sample; women without recent sexual activity excluded."
+    ],
+    "internal_inconsistencies": [
+      "Age reported as 'median ... 48.1+/-7.6' (mean+/-SD format).",
+      "Discussion states FSFI-6 reliability 0.888 'higher than that of the FSFI-6K' although 0.888 is the FSFI-6K value (original Isidori alpha 0.789 per Table 4).",
+      "Sensitivity 0.89 (abstract) vs 89.9% (results)."
+    ],
+    "confidence": "Text present but column order scrambled; references 1-8 and part of Methods interleaved; Fig. 1 axis only. Content recoverable."
+  },
+  {
+    "file": "ART001011148.txt",
+    "citation": {"first_author": "Won SH (원승희)", "year": 2004, "journal": "J Korean Soc Biol Ther Psychiatry (생물치료정신의학) 10(1):25-35", "title": "Development of a Sexual Function Questionnaire-Korean Version (SFQ-K) for Female Sexual Dysfunction: Study on Reliability and Validity (여성 성기능장애 평가를 위한 한국판 성기능 설문지의 개발: 신뢰도와 타당도 연구)"},
+    "instrument": {"name": "Sexual Function Questionnaire - Korean (SFQ-K)", "version": "Quirk 2002 SFQ-V1 (31 items) translated; items 27-29 removed -> 28 items; frequency items 13 and 17 rescaled to 0-5", "n_items": 28},
+    "language_validated": ["Korean"],
+    "sample": {"who": "Married cisgender women, age 24-62 (mean 38); 9.7% menopausal", "n": "320 recruited, 290 analysed (abstract says 230 + 90); 90 also completed BISF-W", "country": "South Korea (Daegu, Gyeongbuk)", "setting": "Community convenience sample, Sep 2003-Feb 2004; incomplete responders mostly unmarried and excluded"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "연구 대상자 290명은 모두 기혼자이고, 평균 연령은 38세(24~62세)였다. (All 290 participants were married women, mean age 38.)"},
+    "psychometrics": {
+      "internal_consistency": "Cronbach alpha 0.957 (28 items); factors 0.8410-0.9636; split-half Spearman-Brown 0.926 (factors 0.7677-0.9516)",
+      "factor_structure": "PCA varimax: 5 factors (sexual response 15 items, desire 7, pain 3, non-coital activity 2, satisfaction 1) explaining 71.429%; eigenvalues 8.458/4.573/3.649/2.019/1.301; inter-factor r 0.215-0.760",
+      "test_retest": "not tested",
+      "construct_validity": "Concurrent/criterion: SFQ-K total vs BISF-W r=0.853 (n=90), vs BISF-W factors 0.636-0.795; BDI r=-0.260; SWLS r=0.272",
+      "discriminant_validity": "Not tested (authors say known-groups/discriminant validity in high-risk groups needed)",
+      "cutoff_ROC": "none",
+      "content_validity": "Translation committee (2 researchers + clinical psychologist, English professor), bilingual back-translation, urologist and gynaecologist review, term definitions agreed, pilot with 20 married women"
+    },
+    "paper_claim": "\"SFQ-K is thought to have a good reliability and validity that be used for Korean women subjects.\"",
+    "limitations_trans_or_korea": [
+      "Married cis women only (unmarried excluded de facto); regional convenience sample; no clinical FSD group.",
+      "Partner-relationship items dropped; single-item 'satisfaction' factor; no test-retest; no cut-off.",
+      "Items presuppose vaginal anatomy (vaginal warmth, pulsating, lubrication); untested in trans people."
+    ],
+    "internal_inconsistencies": [
+      "Abstract: data from 320 women, 230 + 90 split; Methods: 290 analysed (90.6%).",
+      "Table 2 corrected item-total correlations and Table 6 correlations all printed negative although text describes positive correlations (likely extraction sign artefact).",
+      "Text gives SFQ-K factor 3 (pain) vs BISF-W factor 1 r=0.868; Table 6 shows 0.866.",
+      "Abstract split-half range 0.7677-0.951 vs text 0.7677-0.9516."
+    ],
+    "confidence": "Full Korean text present; header duplicated by extraction; minus signs in Tables 2 and 6 appear unreliable."
+  },
+  {
+    "file": "ART001270837.txt",
+    "citation": {"first_author": "Kim DI (김동일)", "year": 2008, "journal": "Journal of Oriental Obstetrics & Gynecology (대한한방부인과학회지) 21(3):121-131", "title": "Basic Research to Identify Application Criterion for Korean Version of FSFI as an Assessment Tool for Clinical Trial of Sexual Dysfunction in Female (여성의 성기능장애 평가척도인 한글판 FSFI 척도의 임상시험 적용기준에 관한 기초연구)"},
+    "instrument": {"name": "Female Sexual Function Index, Korean version (FSFI-K, Kim HY 2002)", "version": "19-item, 6 domains; full Korean item text reproduced in appendix", "n_items": 19},
+    "language_validated": ["Korean (application of existing version; not a validation study)"],
+    "sample": {"who": "Married cisgender women aged 30-45 with regular sexual activity, in good general health", "n": "40 analysed (abstract says 41 enlisted)", "country": "South Korea (Seoul, Incheon)", "setting": "6 Korean-medicine (한의원) clinics; anonymous mailed questionnaires"},
+    "transgender_participants": {"included": false, "reported_separately": "No", "quote": "연구에 참여한 사람들은 서울과 인천에 거주하는 30-45세 사이의 성생활이 규칙적으로 이루어지는 기혼여성들이었다. (Participants were married women aged 30-45 living in Seoul and Incheon with regular sexual activity.)"},
+    "psychometrics": {
+      "internal_consistency": "not reported",
+      "factor_structure": "not tested",
+      "test_retest": "not tested",
+      "construct_validity": "not tested",
+      "discriminant_validity": "not tested",
+      "cutoff_ROC": "No ROC. Proposed trial-entry criterion of 26 = sample mean 26.32 (SD 3.78, median 26.55) truncated; 18 (45%) below 26. Age-group and marriage-duration comparisons non-significant (p=0.25, 0.36)",
+      "content_validity": "not tested (relies on Kim 2002 validation)"
+    },
+    "paper_claim": "\"The mean value for Korean version of FSFI, which scored 26 might be acceptable as a criterion for selecting participants in clinical trial of sexual dysfunction.\"",
+    "limitations_trans_or_korea": [
+      "Not a psychometric validation; a descriptive score distribution in 40 women; a sample mean is not a diagnostic cut-off.",
+      "Married cis women only; small, age-skewed clinic sample (author acknowledges cannot generalise).",
+      "No trans participants; items presuppose vaginal anatomy."
+    ],
+    "internal_inconsistencies": [
+      "Abstract: 41 women enlisted; results: 40.",
+      "Introduction says FSFI has five subdomains; Methods/Table 1 list six.",
+      "Discussion refers to '4명' (4 subjects) - evidently 40.",
+      "Table 1 domain minimum scores inconsistent with stated full-scale minimum 2.0."
+    ],
+    "confidence": "Full Korean text present (word spacing lost in extraction); Figs 1-3 absent."
+  }
+]

@@ -32,3 +32,28 @@ The only Korean trans-related instruments found measure attitudes towards trans 
 - Korean-language sexual-function instruments exist (FSFI, FSDS, QSF-K, and probably IIEF), and all were validated in cisgender people.
 - No Korean-language sexual-function instrument validated in trans people was found.
 - **Scope of that absence claim:** PubMed and KCI only, searched 29 November 2026.
+
+## Full-text charting, 29 November 2026 (UTC): 9 papers read in full, AI-assisted (Claude); for the author's check
+Charted fields per paper are in `instrument-validation-charting.json`.
+
+| Paper | Instrument | Language | Validation sample | Trans participants | Key psychometrics |
+|---|---|---|---|---|---|
+| Lee 2014, Yonsei Med J | FSFI-6K | Korean | Cisgender women, n=220 | None | α 0.888; ICC 0.606; AUC 0.948 (cut-off 21) |
+| Lee 2014, J Korean Med Sci | QSF-K | Korean | Cisgender women, n=220 (same cohort) | None | α 0.83; ICC 0.70 |
+| Won 2004, 생물치료정신의학 | SFQ-K | Korean | Married cisgender women, n=290 | None | α 0.957; r=0.853 with BISF-W |
+| Bae 2006, J Sex Med | FSDS-K | Korean | Married cisgender women, n=104 | None | α 0.96; retest r=0.99; AUC 0.862 |
+| Ku 2005, Urology | KIIEF-5 | Korean | Heterosexual cisgender men, n=307 | None | Known-groups only; sensitivity 0.97 / specificity 0.91 at cut-off 21; no reliability reported |
+| Kim 2008, 대한한방부인과학회지 | FSFI-K (applied, not validated) | Korean | Cisgender women, n=40 | None | No validation statistics |
+| Reisner 2020, Sex Med | TM-SFI (6 items, from FSFI-6) | English (US) | Transmasculine adults, n=150 | All | α 0.80; single factor; no retest |
+| Kaur 2025, JAMA Netw Open | GENDER-Q sexual well-being and orgasm scales | English, Danish, Dutch, French-Canadian | TGD adults, n=5,497 | All | Rasch fit; α 0.94 / 0.93; cross-cultural validity not yet established (authors) |
+| Pope 2025, O&G Open | SatisFunction | English (North American) | After vaginoplasty, n=96 | All | Cognitive interviews; EFA retained 5 factors (abstract says 8); no α |
+
+**Finding (scoped to these papers, plus the PubMed and KCI searches of 29 November 2026):** every Korean-language sexual-function instrument found was validated in cisgender people only. No validation in trans people was found for any Korean-language instrument. The instruments validated in trans people exist only in English and European languages.
+
+**Internal inconsistencies noted in the papers** (recorded, not corrected):
+- Reisner 2020: a reported eigenvalue of 11.13 is impossible for 6 items; the abstract gives the unadjusted OR.
+- Pope 2025: 5 factors retained, but the abstract says 8.
+- Won 2004: n=290 analysed, but the abstract says 320.
+- Bae 2006: α for the 16-item form is 0.99 in the Results but 0.97 in the abstract.
+
+**Still to read in full** (on the hunting list): Vedovo 2020 (oMtFSFI) and its French and Chilean versions; the modified FSFI qualitative study (2026); the Chinese adapted FSFI (2023); AFFIRM (2025, 2026). The original Korean FSFI-19 translation is still to be located.
