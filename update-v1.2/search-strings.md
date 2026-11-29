@@ -143,3 +143,32 @@ All 146 includes and unclears go to full text (§5.3).
 - **Flagged for the author's ruling:** OA:W3106811189, a nonsystematic review whose Table 5 summarises 22 of the authors' own patients without methods. Excluded under criterion (a).
 
 Record-level full-text decisions are published with the screening decisions after the human checks.
+
+### 29 November 2026 (UTC): full-text assessment, batch 2 (152 full texts from the author's archive)
+**Source.** 183 PDFs from the author's EM-001 Sources folder. 152 matched records needing full text: 125 of the 190 v1.1 included studies and 27 of the new records. One scanned PDF (Hage 2001, *Plast Reconstr Surg*) was read by OCR.
+
+**Method.** Twenty parallel batches, AI-assisted, using the fixed full-text prompt (with the same logistics change as batch 1). Re-coding was blind to the v1.1 figures: batches received citation details only. Every decision file was checked against its batch's record list, and none was mismatched.
+
+**Results.**
+- **v1.1 included studies, 125 assessed:** 119 confirmed and 6 excluded on full text.
+  - Djordjevic 2016: sexual outcomes are after reversal surgery, not after gender-affirming care.
+  - Kennis 2022: outcomes are not linked to hormones or genital surgery.
+  - Terrier 2014: mixed cohort, not disaggregated.
+  - Stelmar 2024: no sexual result reported despite the title.
+  - Santanelli 2000: only protective and tactile sensation measured.
+  - Ratanalert 2026 (Thailand): only depth and urinary outcomes measured.
+- **New records, 27 assessed:** 13 included, 13 excluded, 1 unclear. The unclear record is a conference abstract whose text could not be located.
+
+**AI second reads** (recorded as AI, for the author's check; not human verification):
+- **Kim 2003** (PMID 12832887, Korea): the batch gave n=22, the number who had intercourse. Intercourse status is reported for all 28 trans patients, so n=28, as in v1.1.
+- **Two ENIGI conference abstracts:** included by the batch, then excluded under §3. Their data are reported in full in Defreyne 2020, which is already included.
+
+**Korea, after full text:**
+- Kim 2003: n=28.
+- Kim 2008 (PMID 18164673): n=40.
+- Kim 2011 (PMID 22150145): n=2.
+- Kim KH 2026 (PMID 41760062): n=12.
+
+Total 82, pending the author check of every Korean field (§6).
+
+**Still without full text:** 65 of the v1.1 included studies, and 35 new records plus 4 from other sources. These stay on the hunting list.
