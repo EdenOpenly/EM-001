@@ -172,3 +172,28 @@ Record-level full-text decisions are published with the screening decisions afte
 Total 82, pending the author check of every Korean field (§6).
 
 **Still without full text:** 65 of the v1.1 included studies, and 35 new records plus 4 from other sources. These stay on the hunting list.
+
+### 30 November 2026 (UTC): full-text assessment, batch 3 (41 full texts already in the author's archive)
+**Source.** A DOI match of the hunting list against the author's whole document archive (2,848 documents) found 41 of the 100 missing full texts already filed there for other reviews. They were read through the archive's retrieval tools; every text was complete (not truncated).
+
+**Method.** Four parallel batches, AI-assisted, using the fixed full-text prompt. Batches received citation details only. Every decision file was checked against its batch's record list, and none was mismatched.
+
+**Results.**
+- **v1.1 included studies, 40 assessed:** 39 confirmed. One is held for the author's ruling:
+  - Özkan 2018 (PMID 29519186): the batch excluded it as a mixed cohort (9 trans women, 34 MRKH) with pooled FSFI. v1.1 included it on the reasoning that intercourse outcomes were attributable to the trans patients (8/9). It stays included until ruled.
+- **New records, 1 assessed:** Smith 2022 (*Sexual Medicine*, revision peritoneal vaginoplasty), included, n=10.
+
+**Flagged for the author's ruling (borderline inclusion):**
+- Yang 2024 (PMID 39055628): the only sexual result is satisfaction with reduced erections (cyproterone vs spironolactone).
+- van Heesewijk 2026 (PMID 42217199): the only sexual result is open-ended perceived change in sex drive (2 participants).
+
+**Possible overlapping cohorts, for the author's ruling:**
+- Lawrence 2005 and Lawrence 2006: the same mailed survey (232 trans women, one Portland surgeon).
+- Wierckx 2011 (PMID 21602316, 45 trans men) and Wierckx 2011 (PMID 21699661, 49 trans men): Ghent, same period.
+- ENIGI: Gieles 2023, Kerckhof 2019 and Wierckx 2014 (PMID 24828032) against Defreyne 2020 (already proposed).
+- Ghent: Weyers 2009 (50 trans women after surgery) and Wierckx 2014 (PMID 24165564, 352 trans women and men on hormones).
+- Amsterdam vaginoplasty: Buncamper 2015 (49) and Buncamper 2017 (58).
+
+**Running totals:** 165 of the 190 v1.1 included studies assessed on full text (158 confirmed, 6 excluded, 1 held for ruling); 39 new records assessed (22 included). Still without full text: 25 v1.1 included studies and 34 new records.
+
+**Korea:** no Korean study among these 41. The figures are unchanged: 4 studies, 82 participants, pending the author check (§6).
